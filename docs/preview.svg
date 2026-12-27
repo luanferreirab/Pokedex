@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="720" viewBox="0 0 1240 720" role="img" aria-labelledby="title desc">
+  <title id="title">Preview da Pokédex DEX Nacional</title>
+  <desc id="desc">Duas telas do aplicativo: a grade da Pokédex e o detalhe de Charmander.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#0a1024"/><stop offset="1" stop-color="#050816"/></linearGradient>
+    <linearGradient id="card" x2="1" y2="1"><stop stop-color="#111d3c"/><stop offset="1" stop-color="#0a1023"/></linearGradient>
+    <linearGradient id="fire" x2="1" y2="1"><stop stop-color="#ffad55"/><stop offset="1" stop-color="#d76a37"/></linearGradient>
+    <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#65c8ff"/><stop offset="1" stop-color="#2469a6"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="20"/></filter>
+    <clipPath id="screenA"><rect x="69" y="61" width="340" height="603" rx="28"/></clipPath>
+    <clipPath id="screenB"><rect x="470" y="61" width="340" height="603" rx="28"/></clipPath>
+    <clipPath id="screenC"><rect x="871" y="61" width="340" height="603" rx="28"/></clipPath>
+  </defs>
+  <rect width="1240" height="720" rx="26" fill="url(#bg)"/>
+  <circle cx="1050" cy="80" r="190" fill="#35e8ff" opacity=".035"/>
+  <text x="70" y="39" fill="#7f93b5" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">DEX NACIONAL · PREVIEW DO PROJETO</text>
+  <text x="1056" y="39" fill="#35e8ff" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">IONIC + REACT</text>
+  <text x="70" y="690" fill="#7f93b5" font-family="Arial,sans-serif" font-size="12">BUSCA · FILTROS · FAVORITOS · DETALHE COM AURA POR TIPO</text>
+
+  <text x="69" y="54" fill="#35e8ff" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">01 / DEX NACIONAL</text>
+  <rect x="65" y="57" width="348" height="611" rx="31" fill="#03050c" stroke="#243253" stroke-width="1.5"/>
+  <g clip-path="url(#screenA)" font-family="Arial,sans-serif">
+    <rect x="69" y="61" width="340" height="603" fill="#050816"/>
+    <circle cx="91" cy="91" r="4" fill="#4dffb0"/>
+    <text x="103" y="94" fill="#7f93b5" font-size="9" font-weight="700" letter-spacing="1.2">SISTEMA ONLINE · DEX NACIONAL</text>
+    <text x="91" y="140" fill="#eaf6ff" font-size="32" font-weight="700">Pokédex</text>
+    <rect x="90" y="159" width="252" height="46" rx="13" fill="#0c1230" stroke="#1c2b50"/>
+    <circle cx="108" cy="181" r="6" fill="none" stroke="#35e8ff" stroke-width="1.5"/><path d="m113 186 5 5" stroke="#35e8ff" stroke-width="1.5"/>
+    <text x="128" y="185" fill="#7183a5" font-size="11">Nome ou número…</text>
+    <rect x="350" y="159" width="41" height="46" rx="12" fill="#123544" stroke="#35e8ff"/>
+    <path d="M363 174h15m-13 5h11m-8 5h5" stroke="#35e8ff" stroke-width="2" stroke-linecap="round"/>
+    <g>
+      <rect x="90" y="221" width="145" height="165" rx="17" fill="url(#card)" stroke="#28775b"/>
+      <text x="104" y="241" fill="#4dffb0" font-size="10" font-weight="700">#001</text>
+      <path d="M162 250 190 266v32l-28 17-28-17v-32z" fill="#153c36" stroke="#4dffb0" stroke-opacity=".8"/>
+      <image href="assets/bulbasaur.png" x="125" y="245" width="74" height="74" preserveAspectRatio="xMidYMid meet"/>
+      <text x="104" y="350" fill="#eaf6ff" font-size="14" font-weight="700">Bulbasaur</text>
+      <rect x="104" y="361" width="52" height="17" rx="8" fill="#173f37"/><text x="112" y="373" fill="#4dffb0" font-size="8">PLANTA</text>
+      <rect x="161" y="361" width="48" height="17" rx="8" fill="#2b1b42"/><text x="169" y="373" fill="#d7a6ff" font-size="8">VENENO</text>
+    </g>
+    <g>
+      <rect x="243" y="221" width="148" height="165" rx="17" fill="url(#card)" stroke="#a75532"/>
+      <text x="257" y="241" fill="#ff9a3d" font-size="10" font-weight="700">#004</text>
+      <path d="M317 250 345 266v32l-28 17-28-17v-32z" fill="#4a3023" stroke="#ff9a3d" stroke-opacity=".85"/>
+      <image href="assets/charmander.png" x="280" y="245" width="74" height="74" preserveAspectRatio="xMidYMid meet"/>
+      <text x="257" y="350" fill="#eaf6ff" font-size="14" font-weight="700">Charmander</text>
+      <rect x="257" y="361" width="42" height="17" rx="8" fill="#52331e"/><text x="267" y="373" fill="#ffad55" font-size="8">FOGO</text>
+    </g>
+    <g>
+      <rect x="90" y="399" width="145" height="165" rx="17" fill="url(#card)" stroke="#275f91"/>
+      <text x="104" y="419" fill="#4da8ff" font-size="10" font-weight="700">#007</text>
+      <path d="M162 428 190 444v32l-28 17-28-17v-32z" fill="#172c46" stroke="#4da8ff"/>
+      <image href="assets/squirtle.png" x="125" y="423" width="74" height="74" preserveAspectRatio="xMidYMid meet"/>
+      <text x="104" y="528" fill="#eaf6ff" font-size="14" font-weight="700">Squirtle</text>
+      <rect x="104" y="539" width="43" height="17" rx="8" fill="#183e5d"/><text x="114" y="551" fill="#7bc5ff" font-size="8">ÁGUA</text>
+    </g>
+    <g>
+      <rect x="243" y="399" width="148" height="165" rx="17" fill="url(#card)" stroke="#8f7930"/>
+      <text x="257" y="419" fill="#ffe14d" font-size="10" font-weight="700">#025</text>
+      <path d="M317 428 345 444v32l-28 17-28-17v-32z" fill="#413d25" stroke="#ffe14d"/>
+      <image href="assets/pikachu.png" x="280" y="423" width="74" height="74" preserveAspectRatio="xMidYMid meet"/>
+      <text x="257" y="528" fill="#eaf6ff" font-size="14" font-weight="700">Pikachu</text>
+      <rect x="257" y="539" width="60" height="17" rx="8" fill="#4a4221"/><text x="265" y="551" fill="#ffe14d" font-size="8">ELÉTRICO</text>
+    </g>
+    <rect x="69" y="589" width="340" height="75" fill="#080d20" stroke="#1c294a"/>
+    <path d="M70 589h338" stroke="#1c294a"/>
+    <text x="119" y="624" fill="#35e8ff" font-size="11" font-weight="700">DEX</text>
+    <text x="210" y="624" fill="#7f93b5" font-size="10">FAVORITOS</text>
+    <text x="314" y="624" fill="#7f93b5" font-size="10">GERAÇÕES</text>
+  </g>
+
+  <text x="470" y="54" fill="#ff9a3d" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">02 / PERFIL DO POKÉMON</text>
+  <rect x="466" y="57" width="348" height="611" rx="31" fill="#03050c" stroke="#243253" stroke-width="1.5"/>
+  <g clip-path="url(#screenB)" font-family="Arial,sans-serif">
+    <rect x="470" y="61" width="340" height="603" fill="#050816"/>
+    <path d="M497 91 487 101l10 10m-10-10h20" fill="none" stroke="#eaf6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="488" y="122" width="304" height="192" rx="18" fill="url(#fire)"/>
+    <circle cx="559" cy="219" r="67" fill="#ffd07b" opacity=".35" filter="url(#glow)"/>
+    <text x="502" y="161" fill="#fff" opacity=".12" font-size="40" font-weight="700" letter-spacing="2">BLAZE</text>
+    <image href="assets/charmander.png" x="509" y="166" width="117" height="117" preserveAspectRatio="xMidYMid meet"/>
+    <text x="641" y="208" fill="#553522" font-size="12" font-weight="700">#004</text>
+    <text x="641" y="232" fill="#fffaf5" font-size="23" font-weight="700">Charmander</text>
+    <rect x="641" y="244" width="46" height="19" rx="9" fill="#ffffff" fill-opacity=".25"/><text x="651" y="257" fill="#fff" font-size="9">FOGO</text>
+    <circle cx="768" cy="278" r="2" fill="#fff" opacity=".55"/><circle cx="780" cy="278" r="2" fill="#fff" opacity=".45"/><circle cx="792" cy="278" r="2" fill="#fff" opacity=".35"/>
+    <rect x="488" y="329" width="304" height="42" rx="12" fill="#0c1230" stroke="#1b294e"/>
+    <rect x="498" y="335" width="88" height="31" rx="9" fill="#142b3b"/>
+    <text x="522" y="355" fill="#35e8ff" font-size="11" font-weight="700">Sobre</text>
+    <text x="618" y="355" fill="#7f93b5" font-size="11">Atributos</text>
+    <text x="713" y="355" fill="#7f93b5" font-size="11">Evolução</text>
+    <rect x="488" y="386" width="304" height="214" rx="17" fill="#0c1224" stroke="#1b3650"/>
+    <text x="506" y="416" fill="#b9c7da" font-size="12">Pokémon Lagarto. A chama na ponta da</text>
+    <text x="506" y="434" fill="#b9c7da" font-size="12">cauda mostra sua energia vital.</text>
+    <g>
+      <rect x="502" y="452" width="84" height="55" rx="10" fill="#11232d" stroke="#225044"/>
+      <rect x="594" y="452" width="84" height="55" rx="10" fill="#11232d" stroke="#225044"/>
+      <rect x="686" y="452" width="91" height="55" rx="10" fill="#11232d" stroke="#225044"/>
+      <text x="511" y="470" fill="#7f93b5" font-size="7" font-weight="700">ALTURA</text><text x="511" y="491" fill="#eaf6ff" font-size="14" font-weight="700">0,6 m</text>
+      <text x="603" y="470" fill="#7f93b5" font-size="7" font-weight="700">PESO</text><text x="603" y="491" fill="#eaf6ff" font-size="14" font-weight="700">8,5 kg</text>
+      <text x="695" y="470" fill="#7f93b5" font-size="7" font-weight="700">CAPTURA</text><text x="695" y="491" fill="#eaf6ff" font-size="14" font-weight="700">45</text>
+    </g>
+    <path d="M505 524h270m-270 34h270m-270 34h270" stroke="#1a2740"/>
+    <text x="507" y="542" fill="#7f93b5" font-size="10">Espécie</text><text x="606" y="542" fill="#eaf6ff" font-size="10">Pokémon Lagarto</text>
+    <text x="507" y="576" fill="#7f93b5" font-size="10">Habilidade</text><text x="606" y="576" fill="#eaf6ff" font-size="10">Blaze</text>
+  </g>
+  <text x="871" y="54" fill="#b57bff" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">03 / FILTROS</text>
+  <rect x="867" y="57" width="348" height="611" rx="31" fill="#03050c" stroke="#243253" stroke-width="1.5"/>
+  <g clip-path="url(#screenC)" font-family="Arial,sans-serif">
+    <rect x="871" y="61" width="340" height="603" fill="#050816"/>
+    <text x="895" y="111" fill="#eaf6ff" font-size="24" font-weight="700">Pokédex</text>
+    <rect x="891" y="128" width="300" height="45" rx="12" fill="#0c1230" stroke="#1c2b50"/>
+    <text x="910" y="156" fill="#7183a5" font-size="11">⌕  Buscar nome ou número…</text>
+    <rect x="891" y="190" width="140" height="140" rx="16" fill="#0c1230" stroke="#1b294e"/>
+    <rect x="1040" y="190" width="151" height="140" rx="16" fill="#0c1230" stroke="#1b294e"/>
+    <rect x="871" y="61" width="340" height="603" fill="#02040d" opacity=".64"/>
+    <rect x="871" y="241" width="340" height="423" rx="24" fill="#0c1230" stroke="#233455"/>
+    <rect x="1007" y="254" width="68" height="4" rx="2" fill="#35e8ff"/>
+    <text x="895" y="294" fill="#eaf6ff" font-size="21" font-weight="700">Filtros</text>
+    <text x="895" y="313" fill="#7f93b5" font-size="10">Ajuste tipo, fraqueza e intervalo.</text>
+    <text x="895" y="343" fill="#35e8ff" font-size="9" font-weight="700" letter-spacing="1">TIPOS</text>
+    <g font-size="9" font-weight="700">
+      <rect x="895" y="354" width="62" height="23" rx="11" fill="#245744"/><text x="908" y="369" fill="#4dffb0">PLANTA</text>
+      <rect x="965" y="354" width="54" height="23" rx="11" fill="#513522"/><text x="978" y="369" fill="#ffad55">FOGO</text>
+      <rect x="1027" y="354" width="56" height="23" rx="11" fill="#173e5e"/><text x="1040" y="369" fill="#7bc5ff">ÁGUA</text>
+      <rect x="1091" y="354" width="88" height="23" rx="11" fill="#473d1d"/><text x="1102" y="369" fill="#ffe14d">ELÉTRICO</text>
+      <rect x="895" y="383" width="62" height="23" rx="11" fill="#2e1f49"/><text x="908" y="398" fill="#d1a1ff">VENENO</text>
+      <rect x="965" y="383" width="52" height="23" rx="11" fill="#4d2340"/><text x="978" y="398" fill="#ff82ad">FADA</text>
+    </g>
+    <text x="895" y="434" fill="#35e8ff" font-size="9" font-weight="700" letter-spacing="1">FRAQUEZAS</text>
+    <g font-size="9"><rect x="895" y="445" width="61" height="23" rx="11" fill="#14243a" stroke="#335578"/><text x="908" y="460" fill="#9ac9ff">ÁGUA</text><rect x="964" y="445" width="53" height="23" rx="11" fill="#513522"/><text x="977" y="460" fill="#ffad55">FOGO</text><rect x="1025" y="445" width="63" height="23" rx="11" fill="#14243a" stroke="#335578"/><text x="1037" y="460" fill="#9ac9ff">ELÉTRICO</text><rect x="1096" y="445" width="62" height="23" rx="11" fill="#14243a" stroke="#335578"/><text x="1108" y="460" fill="#9ac9ff">PLANTA</text></g>
+    <text x="895" y="498" fill="#35e8ff" font-size="9" font-weight="700" letter-spacing="1">INTERVALO DE NÚMEROS</text>
+    <path d="M900 526h275" stroke="#263451" stroke-width="4" stroke-linecap="round"/><path d="M930 526h190" stroke="#35e8ff" stroke-width="4" stroke-linecap="round"/><circle cx="930" cy="526" r="7" fill="#eaf6ff" stroke="#35e8ff" stroke-width="2"/><circle cx="1120" cy="526" r="7" fill="#eaf6ff" stroke="#35e8ff" stroke-width="2"/>
+    <text x="916" y="550" fill="#7f93b5" font-size="9">#001</text><text x="1107" y="550" fill="#7f93b5" font-size="9">#587</text>
+    <rect x="895" y="581" width="133" height="45" rx="12" fill="#111a34" stroke="#344362"/><text x="941" y="609" fill="#d1dded" font-size="11" font-weight="700">Limpar</text>
+    <rect x="1037" y="581" width="142" height="45" rx="12" fill="#35cfe6"/><text x="1083" y="609" fill="#05101d" font-size="11" font-weight="700">Aplicar</text>
+  </g>
+</svg>
